@@ -1,0 +1,12 @@
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #4c0bce;;
+    color: aliceblue;
+
+}
+nav span{
+    margin-right: 10px;
+}
